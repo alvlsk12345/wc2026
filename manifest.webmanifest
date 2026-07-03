@@ -1,0 +1,17 @@
+{
+  "name": "Чемпионат мира 2026",
+  "short_name": "ЧМ 2026",
+  "description": "Дэшборд Чемпионата мира по футболу 2026: группы, матчи, плей-офф, бомбардиры, составы",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
